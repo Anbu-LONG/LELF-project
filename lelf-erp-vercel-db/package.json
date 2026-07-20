@@ -1,0 +1,10 @@
+{
+  "name": "lelf-erp-vercel-sync",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LELF ERP with a Vercel-hosted Blob backend for automatic cross-device sync.",
+  "dependencies": {
+    "@vercel/blob": "^2.3.0"
+  }
+}
